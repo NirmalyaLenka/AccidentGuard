@@ -127,3 +127,9 @@ The README was checked against the current firmware, wiring notes, BOM, library 
 - **Audit date:** 13 November 2026
 - **Scope:** documentation-only review; firmware, pins, and hardware behavior were not changed.
 - **Verification:** compilation, GPS, BLE client behavior, and emergency signaling remain unverified.
+
+## Contact
+
+Maintained up to 25 November 2026.
+
+If you encounter any problems, please contact [carmodbhai@gmail.com](mailto:carmodbhai@gmail.com).
