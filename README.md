@@ -10,7 +10,7 @@ AccidentGuard is an ESP32 prototype that reads an ADXL345 accelerometer and NEO-
 - Reads NMEA data from the GPS module over UART2 and includes coordinates plus a `gps_valid` flag in the status payload.
 - Provides a BLE GATT characteristic that notifies a connected client about once per second.
 
-### Important behavior gaps
+### Important behavior gaps 
 
 - The emergency routine is a placeholder: it prints the GPS position and a message to Serial. The main firmware does **not** send SMS or place phone calls.
 - `sms_caller.h` is not included or invoked by `accident_guard.ino`; its presence does not mean SIM800L support is integrated.
