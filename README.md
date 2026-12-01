@@ -21,7 +21,7 @@ AccidentGuard is an ESP32 prototype that reads an ADXL345 accelerometer and NEO-
 
 Do not use this prototype as your only means of requesting help, as a substitute for a certified crash detector, or as an anti-theft security product.
 
-## Hardware and pinout
+## Hardware and pinout 
 
 See [`WIRING.txt`](WIRING.txt), [`BOM.txt`](BOM.txt), and the included [`ADXL345.pdf`](ADXL345.pdf) reference.
 
