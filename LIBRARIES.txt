@@ -3,7 +3,7 @@
 Install these libraries in Arduino IDE before compiling.
 Go to: Sketch > Include Library > Manage Libraries
 
----
+
 
 1. Adafruit ADXL345
    - Search: "Adafruit ADXL345"
@@ -22,7 +22,7 @@ Go to: Sketch > Include Library > Manage Libraries
    - Make sure you have ESP32 board installed via Board Manager
    - URL: https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 
----
+
 
 Board Settings in Arduino IDE:
   Board:            ESP32 Dev Module
