@@ -124,9 +124,11 @@ The README was checked against the current firmware, wiring notes, BOM, library 
 
 ## Maintenance & audit
 
-- **Audit date:** 13 November 2026
-- **Scope:** documentation-only review; firmware, pins, and hardware behavior were not changed.
-- **Verification:** compilation, GPS, BLE client behavior, and emergency signaling remain unverified.
+
+- **Audit date:** 9 December 2026
+- **Latest commit reviewed:** `d96625b2bc2ec838e36ebcf712ad85237ffc135a` (`Update config (1).h`, 6 December 2026). The inspected diff changes comment formatting/whitespace only; no firmware behavior change was observed in that diff.
+- **CI/status:** no push-triggered workflow run or commit status was returned by the connected GitHub checks. This does not prove CI is absent.
+- **Verification:** no build, firmware test, or hardware test was run during this audit. Existing runtime limitations above remain in force.
 
 ## Contact
 
